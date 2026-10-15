@@ -36,4 +36,3 @@ Inside a descendant widget, call `context.watch<Counter>()` to rebuild on notifi
 Start with the [complete counter example](https://github.com/argote-dev/factory#connect--manual-usage). Run the [profile example](https://github.com/argote-dev/factory/blob/main/example/README.md) to compare manual Factory, generated Factory, and Provider-only composition using the same widgets and domain classes.
 
 Next: [[Concepts and lifecycle]] · [[Flutter and Provider]]
-

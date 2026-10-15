@@ -34,4 +34,3 @@ For `watch` or `select`, declare `onChange: ChangePolicy.recreate` to construct 
 Previously returned owned values may remain alive until scope closure after a replacement. A failed eager construction exposes an awaitable cleanup future in `FactoryInitializationException`; cleanup failures are aggregated in `FactoryCleanupException`.
 
 For precise API rules and tests, read the [public API guide](https://github.com/argote-dev/factory/blob/main/docs/api-guide.md).
-

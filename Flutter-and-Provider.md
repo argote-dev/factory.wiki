@@ -34,4 +34,3 @@ FactoryScope(
 Expose a child declaration through its local module if widgets must read it. The [runnable profile flow](https://github.com/argote-dev/factory/blob/main/example/README.md) demonstrates parent reuse and child cleanup. For an opt-in notifier that resolves dependencies after construction, see [`FactoryChangeNotifier` in the README](https://github.com/argote-dev/factory#optional-dependency-access-inside-notifiers).
 
 Next: [[Concepts and lifecycle]] · [[Troubleshooting and support]]
-

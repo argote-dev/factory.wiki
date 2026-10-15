@@ -23,4 +23,3 @@ Factory has three packages: [`factory_core`](https://github.com/argote-dev/facto
 - Optional generation: Dart 3.11 or later.
 
 See the [support matrix](https://github.com/argote-dev/factory/blob/main/docs/support.md) for dependency combinations and verified platforms.
-

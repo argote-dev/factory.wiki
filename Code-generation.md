@@ -24,4 +24,3 @@ void configureFactories() {}
 Import the selected runtime facade in both files. For standalone Dart, select `FactoryRuntime.dart`. Run `dart run build_runner build`, then import the generated `registry.factory.dart` and install `appModule` in a `FactoryScope` or `FactoryContainer`.
 
 Registrations must be public top-level `final Factory<T>` values. A registry scans only globs in its package's `lib/` directory. Do not edit generated files by hand; rerun the builder after registration changes. The [generator guide](https://github.com/argote-dev/factory/blob/main/packages/factory_generator/README.md) includes complete file layouts and validation rules.
-

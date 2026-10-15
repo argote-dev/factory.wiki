@@ -21,4 +21,3 @@ Run tests and analysis for the packages you change. Before a pull request, follo
 - [Dependency canary](https://github.com/argote-dev/factory/blob/main/docs/dependency-canary.md) checks published packages against newer allowed dependencies; it is informational.
 
 Use the [contribution guide](https://github.com/argote-dev/factory/blob/main/CONTRIBUTING.md) as the source of truth for development rules.
-

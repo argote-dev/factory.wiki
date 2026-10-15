@@ -13,4 +13,3 @@ Start with the failing boundary: installation, resolution, observation, generati
 | Cleanup fails | Await `close()` or handle `FactoryScope.onError`; inspect `FactoryCleanupException.errors`. A failed eager opening supplies `FactoryInitializationException.cleanup`. |
 
 The [support matrix](https://github.com/argote-dev/factory/blob/main/docs/support.md) lists SDK minimums, validation scope, and a known Flutter 3.41 generator resolution conflict. Use the [issue tracker](https://github.com/argote-dev/factory/issues) for reproducible bugs and the [security policy](https://github.com/argote-dev/factory/blob/main/SECURITY.md) for private vulnerability reports.
-
